@@ -1,0 +1,4 @@
+t3_editScreenReturnsResultToPreviousScreen: PASSED
+  breadcrumb: Level 3 · Shop › Bakery › Butter croissant
+  level 4 returned 'Butter croissant' to level 3 via previousBackStackEntry.savedStateHandle
+  level 2 list shows the new name (shared ViewModel)

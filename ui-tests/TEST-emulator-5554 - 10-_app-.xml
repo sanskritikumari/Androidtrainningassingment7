@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.example.jetpackshop.ShopUiTest" tests="6" failures="0" errors="0" skipped="0" time="36.683" timestamp="2026-12-09T10:03:40" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 10" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="t6_componentsGalleryAndCustomViews" classname="com.example.jetpackshop.ShopUiTest" time="11.3" />
+  <testcase name="t3_editScreenReturnsResultToPreviousScreen" classname="com.example.jetpackshop.ShopUiTest" time="5.31" />
+  <testcase name="t2_fourLevelNavigationAndTabBackStacks" classname="com.example.jetpackshop.ShopUiTest" time="6.166" />
+  <testcase name="t4_cartSharedAcrossScreensBadgeAndCheckout" classname="com.example.jetpackshop.ShopUiTest" time="5.797" />
+  <testcase name="t5_ratingFromCustomViewUpdatesEverywhere" classname="com.example.jetpackshop.ShopUiTest" time="2.222" />
+  <testcase name="t1_defaultTemplateGreetingAndState" classname="com.example.jetpackshop.ShopUiTest" time="3.413" />
+</testsuite>

@@ -1,0 +1,5 @@
+t1_defaultTemplateGreetingAndState: PASSED
+  breadcrumb: Level 1 · Home
+  counter after 3 taps: 'Clicked 3 times' (remember + recomposition)
+  typed 'Priya' → Greeting shows 'Hello Priya!'
+  Cart tab reads the same shared name: 'Hi Priya, your cart'

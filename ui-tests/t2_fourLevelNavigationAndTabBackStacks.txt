@@ -1,0 +1,14 @@
+t2_fourLevelNavigationAndTabBackStacks: PASSED
+  breadcrumb: Level 1 · Shop
+  breadcrumb: Level 2 · Shop › Bakery
+  breadcrumb: Level 3 · Shop › Bakery › Sourdough
+  breadcrumb: Level 4 · Shop › … › item 8 › Edit
+  breadcrumb: Level 1 · Learn
+  breadcrumb: Level 4 · Shop › … › item 8 › Edit
+  Learn tab and back → Shop restored at level 4 (saveState/restoreState)
+  breadcrumb: Level 3 · Shop › Bakery › Sourdough
+  breadcrumb: Level 2 · Shop › Bakery
+  breadcrumb: Level 1 · Shop
+  Up button walked back 4 → 1
+  breadcrumb: Level 2 · Learn › Terminology
+  breadcrumb: Level 3 · Learn › Terminology › Recomposition

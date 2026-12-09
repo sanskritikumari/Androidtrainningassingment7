@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.jetpackshop.ShopViewModelTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-09T10:01:45" hostname="runnervm5g69j" time="0.038">
+  <properties/>
+  <testcase name="addAndRemoveUpdateCountAndTotal" classname="com.example.jetpackshop.ShopViewModelTest" time="0.025"/>
+  <testcase name="placeOrderClearsCartAndKeepsOrder" classname="com.example.jetpackshop.ShopViewModelTest" time="0.003"/>
+  <testcase name="renameFlowsIntoCartLines" classname="com.example.jetpackshop.ShopViewModelTest" time="0.007"/>
+  <testcase name="stateIsImmutableSnapshots" classname="com.example.jetpackshop.ShopViewModelTest" time="0.0"/>
+  <testcase name="ratingIsClampedAndVisibleEverywhere" classname="com.example.jetpackshop.ShopViewModelTest" time="0.002"/>
+  <testcase name="startsWithCatalogAndEmptyCart" classname="com.example.jetpackshop.ShopViewModelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

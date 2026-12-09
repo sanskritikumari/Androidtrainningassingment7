@@ -1,0 +1,8 @@
+t4_cartSharedAcrossScreensBadgeAndCheckout: PASSED
+  2 × Apple → badge 2
+  Home tab: 'Items in your cart: 3'
+  Cart: total ₹176.00 for 3 items, pie chart shown
+  +/- in cart updates total and badge; apple removed at 0
+  breadcrumb: Level 2 · Cart › Order #1001
+  order id 1001 passed as a navigation argument
+  back from order → empty cart (popUpTo removed the dialog step)

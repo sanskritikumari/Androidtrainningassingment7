@@ -1,0 +1,5 @@
+t6_componentsGalleryAndCustomViews: PASSED
+  breadcrumb: Level 2 · Learn › Components
+  every component changed its state: checkbox, switch, radio, chip, FAB, text field, slider, menu
+  breadcrumb: Level 3 · Learn › Components › Custom views
+  RatingBar 5/5; PieChartView (android.view.View via AndroidView) redrawn: 50/0/50

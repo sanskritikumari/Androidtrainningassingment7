@@ -1,0 +1,3 @@
+t5_ratingFromCustomViewUpdatesEverywhere: PASSED
+  tapped star 4 on custom RatingBar → 'Rating: 4/5'
+  leaving and re-opening the item keeps the rating (ViewModel)
